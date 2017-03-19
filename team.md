@@ -12,9 +12,8 @@ Welcome to the Anti-Drug-Jerusalem wiki!
 
 
 ## client
-
-### Other stakeholders in the project
-* course team
+* Client: Jerusalem union against drugs and alcohol.
+* Type: Organization.
 
 ### Team Value
 
@@ -22,5 +21,5 @@ Welcome to the Anti-Drug-Jerusalem wiki!
 2. ...
 3. ...
 ### Team Communication
-We discuss development at our [gitter channel]
+We discuss development at our [gitter.im/jce-il/Anti-Drug-Jerusalem] and our whatsapp group chat.
 
