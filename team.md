@@ -21,5 +21,5 @@ Welcome to the Anti-Drug-Jerusalem wiki!
 2. ...
 3. ...
 ### Team Communication
-We discuss development at our [gitter.im/jce-il/Anti-Drug-Jerusalem] and our whatsapp group chat.
+We discuss development at our gitter.im/jce-il/Anti-Drug-Jerusalem and our whatsapp group chat.
 
