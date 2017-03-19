@@ -1,1 +1,3 @@
-Welcome to the Anti-Drug-Jerusalem wiki!
+Welcome to the 'Anti Drug & Alcohol Jerusalem' wiki!
+
+
