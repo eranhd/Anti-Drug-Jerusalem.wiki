@@ -21,5 +21,5 @@ Welcome to the Anti-Drug-Jerusalem wiki!
 2. ...
 3. ...
 ### Team Communication
-We discuss development at our  and our whatsapp group chat.
+We discuss development at our <a href="https://gitter.im/Anti-Drug-Jerusalem/Lobby">Gitter chat</a> and our whatsapp group chat.
 
