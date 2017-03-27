@@ -18,7 +18,7 @@ Build Prototype
 Development
 
 ## Tools
-
+We build the project in angular2 with use bootstap for web and ionic for app. we help with visualcode and angular cli, also nodejs and fire base. 
 ## Deployment
 
 ## Version Control
