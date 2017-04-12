@@ -42,8 +42,6 @@ Connect the firebase to the application.
 Set up to work with gps and save points on the map so that they will be compressed in firebase
 
 ## Risk Management
-
-
 | | Risk   | Severity   | Response  |
 |-|:------:|:----------:|----------:|
 |1|The server will fall|hige|Purchase a server with more storage |
@@ -51,29 +49,23 @@ Set up to work with gps and save points on the map so that they will be compress
 |3|Writing software for several platforms|hige |Write code in web to fit any platform|
 |4|Customer will not be satisfied with the final result|medium|We will initiate meetings at each stage<br> of the development process to<br> see whether the customer likes the<br> continued development|
 |5|Lack of knowledge to work with gps|hige|Using a practitioner and various online forums|
-|6|Change in team members Because of disagreement|low|We will solve the problems<br>and discuss their resolution|             |7|Customer will change its requirements|low|We will discuss the resolution of the request <br> and apply it to the system|             
+|6|Change in team members Because of disagreement|low|We will solve the problems<br>and discuss their resolution|             |7|Customer will change its requirements|low|We will discuss the resolution of the request<br> and apply it to the system|             
 
 
 
 ## Tools
-We build the project in angular2 with use bootstap for web and ionic for app. we help with visualcode and angular cli, also nodejs and fire base. 
+We build the project in angular2 with use bootstap for web and material for app. we help with visualcode and angular cli, also nodejs and fire base. 
 ## Deployment
-
+angular2 + bootstap , material .
 ## Version Control
 
 ## Coding Convention
 
-## Initial Architecture
 
-## Deployment Diagram
-
+## use case
+<a href="https://ibb.co/gdsArQ"><img src="https://preview.ibb.co/hfbs5k/use_case.png" alt="use_case" border="0"></a>
 ## Testing Strategy
+We will split into two first tests
+The first test is to communicate data between the app and the site to the database.
+The second test is to save gps and operation points with the saved data.
 
-e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
-***
-
-***
-
-***
-
-***
