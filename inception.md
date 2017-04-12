@@ -9,13 +9,13 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
  The system will include a smartphone application and a site where all the information will be stored and presented in a 
  convenient way to the user.
 
-##website:
+##### website:
 1. Open a user by administrator / patroller / user privileges, etc.
 2. View information and statistics.
 3. The database will be stored in firebase and will be linked to the site.
 4. The site will include editing a shift report and an event report.
 
-##application:
+##### application:
 1. When the sightseeing begins, the user will have to fill out an initial report.
 2. View all points to visit during the sightseeing 
 3. Marking a point when there is youth activity
@@ -43,12 +43,15 @@ Set up to work with gps and save points on the map so that they will be compress
 
 ## Risk Management
 
-Risk	Severity	Response
-1	Competitors	High	Work first on new feature
-2	New Technology	Medium	Take an online Mean course
-Build Prototype
-3	New Team	Low	Diversity will help us overcome problems
-Development
+
+| | Risk   | Severity   | Response  |
+|-|:------:|:----------:|----------:|
+|1|The server will fall|hige|Purchase a server with more storage |
+|2|Unknown development environment | Medium |Learning through classmates<br>through the practitioner<br>and through videos YouTube |
+|3|Writing software for several platforms|hige |Write code in web to fit any platform|
+|4|Customer will not be satisfied with the final result|medium|We will initiate meetings at each stage<br> of the development process to<br> see whether the customer likes the<br> continued development|
+|5|Lack of knowledge to work with gps|hige|Using a practitioner and various online forums|
+|6|Change in team members Because of disagreement|low|We will solve the problems<br>and discuss their resolution|             |7|Customer will change its requirements|low|We will discuss the resolution of the request<br>and apply it to the system|             
 
 ## Tools
 We build the project in angular2 with use bootstap for web and ionic for app. we help with visualcode and angular cli, also nodejs and fire base. 
@@ -65,3 +68,10 @@ We build the project in angular2 with use bootstap for web and ionic for app. we
 ## Testing Strategy
 
 e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
+***
+
+***
+
+***
+
+***
