@@ -62,7 +62,7 @@ angular2 + bootstap , material .
 ## Coding Convention
 
 ## Schedule
-| # | Task | Do to | Status |
+|   | Task | Do to | Status |
 |---|------|-------|--------|
 | 1 | Presenting the idea to organize and coordinate expectations |    1.4   |    Done    |
 | 2 | Write a basic app with all the required pages |   1.5    |    in process    |
