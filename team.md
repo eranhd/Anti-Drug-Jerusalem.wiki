@@ -12,7 +12,8 @@ Welcome to the Anti-Drug-Jerusalem wiki!
 
 ## Group diversification
 Our team consists of staff members and various committees, the staff consists of a secular woman and two secular men and a married religious man.
-We all come from different places and with this difference we can build a diverse and uniqueness project with different ideas that replay the customer requirements.
+We come from different parts of the country and grew up in different cultures: One of the team members came from Ethiopian culture, one from Moroccan culture, one from Algerian culture and the fourth from Peruvian and Ashkenazi culture.
+with this differences we can build a diverse and uniqueness project with different ideas that replay the customer requirements.
 
 ## client
 * Client: Jerusalem union against drugs and alcohol.
