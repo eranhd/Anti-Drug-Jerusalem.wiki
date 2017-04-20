@@ -7,7 +7,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ## Initial Feature List
 
  The system will include a smartphone application and a site where all the information will be stored and presented in a 
- convenient way to the user.
+ convenient way to the user.12222
 
 ##### website:
 1. Open a user by administrator / patroller / user privileges, etc.
