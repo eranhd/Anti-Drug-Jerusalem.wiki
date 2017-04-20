@@ -6,7 +6,7 @@
 
 ## Related Documentation
 
--[risk-management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#risk-management))
+- [risk-management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#risk-management))
 - [[user manual]]
 - [sds](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS)
 - [[SDS Review Summary]]
