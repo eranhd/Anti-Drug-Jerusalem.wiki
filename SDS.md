@@ -8,7 +8,7 @@
 
 -[risk-management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#risk-management))
 - [[user manual]]
-- [sds](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SRS)
+- [sds](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS)
 - [[SDS Review Summary]]
 
 ## UML Modeling
