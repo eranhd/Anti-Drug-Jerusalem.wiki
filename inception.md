@@ -25,8 +25,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 7. All information will be stored on the firebase server and displayed on the site.
 
 ## Initial Planning
-
-  The organization sat down and wrote a document of requirements according to the initial meeting.
+The organization sat down and wrote a document of requirements according to the initial meeting.
 After reviewing the requirements document we started to think about the concept of how the system will look and be displayed.
 After formulating the system structure of the site and the application, we presented the organization with permission to start the program writing.
 
@@ -57,10 +56,23 @@ Set up to work with gps and save points on the map so that they will be compress
 We build the project in angular2 with use bootstap for web and material for app. we help with visualcode and angular cli, also nodejs and fire base. 
 ## Deployment
 angular2 + bootstap , material .
+
 ## Version Control
 
 ## Coding Convention
 
+## Schedule
+| # | Task | Do to | Status |
+|---|------|-------|--------|
+| 1 | Presenting the idea to organize and coordinate expectations |    1.4   |    Done    |
+| 2 | Write a basic app with all the required pages |   1.5    |    in process    |
+| 3 | Uploading all the information files that the application will offer and providing the ability to send so that they will be stored in the data storage |   20.5    |    in process    |
+| 4 | Connect the GPS service to the application |   1.6    |    in process    |
+| 5 | Add all the different points and routes required for tours on the GPS maps |   10.6    |    in process    |
+| 6 | Perform a series of tests using the application: faults, convenience and more |   20.6    |    in process    |
+| 7 | Final examination of the final product with the organization of the association |   1.7    |    in process    |
+
+*Throughout the work process we will set up meetings with the organization to show our progress and the product we reached at every stage.
 
 ## use case
 <a href="https://ibb.co/gdsArQ"><img src="https://preview.ibb.co/hfbs5k/use_case.png" alt="use_case" border="0"></a>
