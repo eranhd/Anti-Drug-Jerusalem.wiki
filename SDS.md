@@ -25,7 +25,8 @@
 ### Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
 * security - The system protects the details of patients in the organization by not being accessible to any user or available to the public, but only to the organization's managers who need this information.
-* 
+* maintainability - The customer is given the ability to change the product according to his requirements, meaning that the customer will be able to continue to repair and modify the finished application easily without us.
+We provide this option because the application provides the customer with things that can be changed such as: route changes (different tour routes can change due to changes in levels of activities in certain places), change of team leaders (departure or change of staff), and so on..
 
 #### Security
 
