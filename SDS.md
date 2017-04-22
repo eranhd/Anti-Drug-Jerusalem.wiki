@@ -23,6 +23,9 @@
 ### Persistence
 
 ### Non-functional Requirements
+The design suggested in this document is related to the following non-functional requirements:
+* security - The system protects the details of patients in the organization by not being accessible to any user or available to the public, but only to the organization's managers who need this information.
+* 
 
 #### Security
 
