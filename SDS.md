@@ -53,3 +53,17 @@ The design suggested in this document is related to the following non-functional
 We provide this option because the application provides the customer with things that can be changed such as: route changes (different tour routes can change due to changes in levels of activities in certain places), change of team leaders (departure or change of staff), and so on..
 - usability - The product will contribute to the efficiency of the organization's work: through a more convenient and accessible information gathering, access to the tour map in real time.
 When these are the main problems that are currently being created for the customer.
+
+###Initial Test Plan (optional)
+In order to make sure that our program will create genuine reports and will show the correct and realistic statistics, there is a need in tests that will verify this issue.
+
+* Accessing from different Mobile Phones .
+* Opening dummy accounts and check the behavior the application.
+* After insert a new volunteers  to the BD there is a need to verify that all data was fully and correctly uploaded.
+* After Add and remove volunteers from the trainer lists.
+* Creating a genuine report that reflects the correct information.
+* Check the availability of push notifications by sending event and attendance form submit.
+* Build prototype sketch and present it to the client	
+* Testing the application with the client framework	
+* Test the database by trying to save a lot of information and see how we maintain it effectively.
+
