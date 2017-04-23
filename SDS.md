@@ -16,16 +16,16 @@ This document will describe in detail the software architecture and design of th
 ### Main Product Features & Capabilities:
 | | Main Capability   | Capability Description | Risks Level  |
 |-|:------:|:-------------------:|----------:|
-|1|Register to the system|------:| High |
-|2|Add and Deleting permissions to the system|------:|Medium|
-|3|Add event at Real Time Location |------:| High |
-|4|Generate Reports and send in Real Time Location|------:| High |
-|5|See the Reports description and  Show|------:| Medium |
-|6|Add new requests|------:| Medium |
-|7|Request for volunteer and Add new volunteer|------:| Medium |
-|8| Manufacture Statistic Report|------:| Medium |
-|9|Using App|------:| Low |
-
+|1|Register to the system|  Anti-Drug-Jerusalem members need to be able to register to the system and get their permissions| High |
+|2|Add and Deleting permissions to the system|The administrator can add and download permission to sync the app with Google calendar page for an organization.|Medium|
+|3|Add event at Real Time Location |Every volunteer adds a real-time event from the field and shares the rest of the volunteers with The application.The application should report the event location every 30-60 second.| High |
+|4|Generate Reports and send in Real Time Location|The volunteer will fill out a report on a real-time event from the field, information about a specific child for the child's documentation and sending the information to the staff  with The application.The application should report the event location every  30-60 second.| High |
+|5|See the Reports description and  Show|The manager can open, edit and then report and give highlights on the location and event.| Medium |
+|6|Add new requests|A manager can add new requests as needed to events that occurred in the field.| Medium |
+|7|Request for volunteer and Add new volunteer|The system administrator accepts the volunteers' request to volunteer. You can add new volunteers with certain certificate| Medium |
+|8| Manufacture Statistic Report|The system will provide statistics with different criteria, such as an event, a child and a place.| Medium |
+|9|Using App|User( administrator  and  a volunteers) can view events synced with the app, switch from monthly / weekly / daily view mode, select an organization's event view, and view the list of recommendations.| Low |
+|10| Future analysis |Administrator will be able to recover all the information of existing events for a future analysis of mistakes and making the team a volunteer more efficient in the future| Medium  |
 ## Related Documentation
 
 - [risk management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#risk-management)
