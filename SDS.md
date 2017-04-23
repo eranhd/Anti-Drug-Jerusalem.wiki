@@ -14,7 +14,7 @@ This document will describe in detail the software architecture and design of th
 
 
 ### Main Product Features & Capabilities:
-| | Main ability   | Description | Risks  |
+| | Main Capability   | Capability Description | Risks Level  |
 |-|:------:|:-------------------:|----------:|
 
 
