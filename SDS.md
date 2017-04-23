@@ -45,7 +45,7 @@ We provide this option because the application provides the customer with things
 * usability - The product will contribute to the efficiency of the organization's work: through a more convenient and accessible information gathering, access to the tour map in real time.
 When these are the main problems that are currently being created for the customer.
 
-### [User Manual](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/User-Manual)
+- [User Manual](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/User-Manual)
 (how use the product)
 
 #### Security
