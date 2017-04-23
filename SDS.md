@@ -24,13 +24,13 @@ This document will describe in detail the software architecture and design of th
 - [user manual](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/User-Manual)
 
 ## UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
 ### Deployment Diagrams
+![deployment diagrams](http://i.imgur.com/97rg5z3.png)
 
-### CRC Cards & Class Diagrams
+### Class Diagrams
+![class diagram](http://i.imgur.com/pqeFUna.png)
 
-### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
 
@@ -45,7 +45,3 @@ The design suggested in this document is related to the following non-functional
 We provide this option because the application provides the customer with things that can be changed such as: route changes (different tour routes can change due to changes in levels of activities in certain places), change of team leaders (departure or change of staff), and so on..
 - usability - The product will contribute to the efficiency of the organization's work: through a more convenient and accessible information gathering, access to the tour map in real time.
 When these are the main problems that are currently being created for the customer.
-
-### Initial Test Plan (optional)
-
-### Wireframes
