@@ -17,10 +17,8 @@ This document will describe in detail the software architecture and design of th
 
 ## Related Documentation
 
-- [risk-management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#risk-management)
+- [[risk management]]
 - [[user manual]]
-- [sds](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS)
-- [[SDS Review Summary]]
 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
