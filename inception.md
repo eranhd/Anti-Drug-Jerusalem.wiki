@@ -43,12 +43,12 @@ Set up to work with gps and save points on the map so that they will be compress
 ## Risk Management
 | | Risk   | Severity   | Response  | Likely to occur |
 |-|:------:|:----------:|----------:|----------:|
-|1|The server will fall|hige|Purchase a server with more storage | 1 |
-|2|Unknown development environment | Medium |Learning through classmates<br>through the practitioner<br>and through videos YouTube | 1 |
-|3|Writing software for several platforms|hige |Write code in web to fit any platform| 1 |
-|4|Customer will not be satisfied with the final result|medium|We will initiate meetings at each stage<br> of the development process to<br> see whether the customer likes the<br> continued development| 1 |
-|5|Lack of knowledge to work with gps|hige|Using a practitioner and various online forums| 1 |
-|6|Change in team members Because of disagreement|low|We will solve the problems<br>and discuss their resolution| 1 |             |7|Customer will change its requirements|low|We will discuss the resolution of the request<br> and apply it to the system| 1 |             
+|1|The server will fall|high|Purchase a server with more storage | low |
+|2|Unknown development environment | Medium |Learning through classmates<br>through the practitioner<br>and through videos YouTube | high |
+|3|Writing software for several platforms|high |Write code in web to fit any platform| high |
+|4|Customer will not be satisfied with the final result|medium|We will initiate meetings at each stage<br> of the development process to<br> see whether the customer likes the<br> continued development| medium |
+|5|Lack of knowledge to work with GPS|high|Using a practitioner and various online forums| medium |
+|6|Change in team members Because of disagreement|low|We will solve the problems<br>and discuss their resolution| low |             |7|Customer will change its requirements|low|We will discuss the resolution of the request<br> and apply it to the system| low |             
 
 
 
