@@ -46,6 +46,7 @@ We provide this option because the application provides the customer with things
 When these are the main problems that are currently being created for the customer.
 
 ### [user manual](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/User-Manual)
+(how use the product)
 
 #### Security
 
