@@ -41,7 +41,7 @@ Connect the firebase to the application.
 Set up to work with gps and save points on the map so that they will be compressed in firebase
 
 ## Risk Management
-| | Risk   | Severity   | Response  | Impact on project |
+| | Risk   | Severity   | Response  | Likely to occur |
 |-|:------:|:----------:|----------:|----------:|
 |1|The server will fall|hige|Purchase a server with more storage | 1 |
 |2|Unknown development environment | Medium |Learning through classmates<br>through the practitioner<br>and through videos YouTube | 1 |
