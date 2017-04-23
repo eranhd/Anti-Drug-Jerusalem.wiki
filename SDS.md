@@ -55,6 +55,7 @@ We provide this option because the application provides the customer with things
 When these are the main problems that are currently being created for the customer.
 
 ###Initial Test Plan (optional)
+
 In order to make sure that our program will create genuine reports and will show the correct and realistic statistics, there is a need in tests that will verify this issue.
 
 * Accessing from different Mobile Phones .
