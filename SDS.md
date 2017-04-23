@@ -31,16 +31,16 @@ This document will describe in detail the software architecture and design of th
 
 ### Persistence
 
-* Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server Firebase's.
-* When the device regains connection, the real-time Database synchronizes the local data changes with the remote updates.
-* Additional maintenance and management will be in the hands at Anti Drug & Alcohol Jerusalem.
+- Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server firebases.
+- When the device regains connection, the real-time Database synchronizes the local data changes with the remote updates.
+- Additional maintenance and management will be in the hands at Anti Drug & Alcohol Jerusalem.
 
 ### Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
-* security - The system protects the details of patients in the organization by not being accessible to any user or available to the public, but only to the organization's managers who need this information.
-* maintainability - The customer is given the ability to change the product according to his requirements, meaning that the customer will be able to continue to repair and modify the finished application easily without us.
+- security - The system protects the details of patients in the organization by not being accessible to any user or available to the public, but only to the organization's managers who need this information.
+- maintainability - The customer is given the ability to change the product according to his requirements, meaning that the customer will be able to continue to repair and modify the finished application easily without us.
 We provide this option because the application provides the customer with things that can be changed such as: route changes (different tour routes can change due to changes in levels of activities in certain places), change of team leaders (departure or change of staff), and so on..
-* usability - The product will contribute to the efficiency of the organization's work: through a more convenient and accessible information gathering, access to the tour map in real time.
+- usability - The product will contribute to the efficiency of the organization's work: through a more convenient and accessible information gathering, access to the tour map in real time.
 When these are the main problems that are currently being created for the customer.
 
 ### Initial Test Plan (optional)
