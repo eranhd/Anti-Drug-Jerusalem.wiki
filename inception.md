@@ -42,7 +42,7 @@ Set up to work with gps and save points on the map so that they will be compress
 
 ## Risk Management
 | | Risk   | Severity   | Response  | Impact on project |
-|-|:------:|:----------:|----------:|
+|-|:------:|:----------:|----------:|----------:|
 |1|The server will fall|hige|Purchase a server with more storage | 1 |
 |2|Unknown development environment | Medium |Learning through classmates<br>through the practitioner<br>and through videos YouTube | 1 |
 |3|Writing software for several platforms|hige |Write code in web to fit any platform| 1 |
