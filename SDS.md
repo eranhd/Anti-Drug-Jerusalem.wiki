@@ -33,6 +33,10 @@ This document will describe in detail the software architecture and design of th
 
 ### Persistence
 
+* Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server Firebase's.
+* When the device regains connection, the real-time Database synchronizes the local data changes with the remote updates.
+* Additional maintenance and management will be in the hands at Anti Drug & Alcohol Jerusalem.
+
 ### Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
 * security - The system protects the details of patients in the organization by not being accessible to any user or available to the public, but only to the organization's managers who need this information.
