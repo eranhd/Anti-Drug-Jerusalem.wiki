@@ -13,7 +13,10 @@ This document will describe in detail the software architecture and design of th
 6. Check the correctness of the structure
 
 
-### Main Product Features & Capabilities
+### Main Product Features & Capabilities:
+| | Main ability   | Description | Risks  |
+|-|:------:|:-------------------:|----------:|
+
 
 ## Related Documentation
 
