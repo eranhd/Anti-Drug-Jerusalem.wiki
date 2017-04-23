@@ -16,15 +16,15 @@ This document will describe in detail the software architecture and design of th
 ### Main Product Features & Capabilities:
 | | Main Capability   | Capability Description | Risks Level  |
 |-|:------:|:-------------------:|----------:|
-|1|Register to the system|------:|------:|
-|2|Add and Deleting permissions to the system|------:|------:|
-|3|Add event at Real Time Location |------:|------:|
-|4|Generate Reports and send in Real Time Location|------:|------:|
-|5|See the Reports description and  Show|------:|------:|
-|6|Add new requests|------:|------:|
-|7|Request for volunteer and Add new volunteer|------:|------:|
-|8| Manufacture Statistic Report|------:|------:|
-|9|Using App|------:|------:|
+|1|Register to the system|------:| High |
+|2|Add and Deleting permissions to the system|------:|Medium|
+|3|Add event at Real Time Location |------:| High |
+|4|Generate Reports and send in Real Time Location|------:| High |
+|5|See the Reports description and  Show|------:| Medium |
+|6|Add new requests|------:| Medium |
+|7|Request for volunteer and Add new volunteer|------:| Medium |
+|8| Manufacture Statistic Report|------:| Medium |
+|9|Using App|------:| Low |
 
 ## Related Documentation
 
