@@ -28,7 +28,7 @@
 ## Task Management
  * [Main Task Board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects/1)
 
- link to [issues](https://github.com/eranhd/Anti-Drug-Jerusalem/issues)and [board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects)
+ link to [issues](https://github.com/eranhd/Anti-Drug-Jerusalem/issues) and [board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects)
 
  # Iteration1:
  Finish the App screen
