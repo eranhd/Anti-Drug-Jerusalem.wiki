@@ -30,6 +30,15 @@ Iteration 0 - Zero Feature Release
 
  link to [issues](https://github.com/eranhd/Anti-Drug-Jerusalem/issues)and [board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects)
 
+ # Iteration1:
+ Finish the App screen
+ Functionality:
+  * Web user Authentication - the login page
+  * Start shift
+  * Adding Report
+  * End Shift
+  * Setting report
+
  Total Estimation 
  1 week
 
