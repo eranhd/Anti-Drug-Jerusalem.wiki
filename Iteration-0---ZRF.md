@@ -8,8 +8,17 @@ Iteration 0 - Zero Feature Release
  * Planning the first round using the Scram method
 
 ## Task Management
+ * [Main Task Board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects/1)
+
+ link to [issues](https://github.com/eranhd/Anti-Drug-Jerusalem/issues)and [board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects)
+
+ Total Estimation 
+ 1 week
 
 ## Documentation
+ User Manual
+ 
+ Development Manual
 
 ## Meeting Summaries
 
