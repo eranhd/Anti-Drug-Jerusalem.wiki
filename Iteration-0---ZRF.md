@@ -1,5 +1,23 @@
 Iteration 0 - Zero Feature Release
 
+[Prototype](https://antidrugsjerusalem.firebaseapp.com/)
+
+# Web App Screen
+1. Login
+2. Home Page
+3. Report Setting
+4. Useres Setting
+5. Maps
+6. Graphs
+
+# App Screen
+1. Login
+2. Add Report
+3. Start Shifts
+4. Set Team
+
+
+
 ## Iteration Goal
  *  List the User Stories sorted by customer needs and divided by rounds
  * Display our Prototype - the App screens view
@@ -18,7 +36,7 @@ Iteration 0 - Zero Feature Release
 ## Documentation
  [User Manual](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/User-Manual)
  
- Development Manual
+ [Development Manual](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual)
 
 ## Meeting Summaries
 
