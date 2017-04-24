@@ -1,1 +1,0 @@
-https://github.com/eranhd/Anti-Drug-Jerusalem.wiki.git
