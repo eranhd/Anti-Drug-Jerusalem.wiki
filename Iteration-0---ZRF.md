@@ -16,7 +16,7 @@ Iteration 0 - Zero Feature Release
  1 week
 
 ## Documentation
- User Manual
+ [User Manual](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/User-Manual)
  
  Development Manual
 
