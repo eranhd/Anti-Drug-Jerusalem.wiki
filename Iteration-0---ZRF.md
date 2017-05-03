@@ -3,6 +3,7 @@
 [Prototype](https://antidrugsjerusalem.firebaseapp.com/)
 
 # Web App Screen
+The main idea in the PC Web application contains:
 1. Login
 2. Home Page
 3. Report Setting
@@ -11,6 +12,7 @@
 6. Graphs
 
 # App Screen
+The main idea in mobile application contains:
 1. Login
 2. Add Report
 3. Start Shifts
