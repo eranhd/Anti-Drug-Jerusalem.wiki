@@ -33,17 +33,7 @@ The document include:
 
  link to [issues](https://github.com/eranhd/Anti-Drug-Jerusalem/issues) and [board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects)
 
- # Iteration1:
-At this Iteration we would have a prototype software complete. The prototype software would:
 
-* Web user Authentication - the login page
-* Start shift
-* Adding Report
-* End Shift
-* Setting report
-* Total Estimation 1 week.
-
-at the end of this iteration, we would have also defined software requirements, according client requests.
 
  # Iteration2:
 At this iteration we will start to deal with the gps from entering points and saving data in the Base database.
