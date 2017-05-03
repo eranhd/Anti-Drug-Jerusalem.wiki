@@ -36,7 +36,7 @@ The document include:
  link to [issues](https://github.com/eranhd/Anti-Drug-Jerusalem/issues) and [board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects)
 
 ## Documentation
-# Relevant links
+## Relevant links
 
  [Prototype](https://antidrugsjerusalem.firebaseapp.com/)
 
