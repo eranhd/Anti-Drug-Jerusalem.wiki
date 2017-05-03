@@ -40,9 +40,8 @@ The document include:
 
 ## Meeting Summaries
 In this session we distribute roles of team members, and open a progress table to track project tasks.
-After consultation with our course instructor, it was decided to meet with the client in order to continue the work on the project.
-During our last meeting with the client, we introduced the SRS SRS document system based on our first meeting. We discussed the requirements and decided together to focus on the application and also on the PC web application.
-We focus and manufacture the application by knowing the encounter with the client. Mobile applications for volunteer staff and volunteer team manager.
+After consulting with our course instructor, it was decided to meet with the client in order to continue the work on the project.
+During our last meeting with the client, we showed our SRS document and system prototype based on the first meeting we had. We discussed the requirements and decided together to focus on the mobile application and also on the PC web application. We focus and manufacture the application by knowing the encounter with the client. Mobile applications for volunteer staff and volunteer team manager.
 
 ## Retrospective
 
