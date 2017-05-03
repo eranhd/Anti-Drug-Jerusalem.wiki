@@ -20,7 +20,7 @@
 
 ## Iteration Goal
 This ZFR document describes which missions we done already and which missions we to do in the future with the priority of each issue. It's help us to understand what is the bugs in our project,in which state we are and about what we need to focus on in order to be able finish our job.
- # The document include:
+The document include:
  * List the User Stories sorted by customer needs and divided by rounds
  * Display our Prototype - the App screens view
  * Getting started with version management
