@@ -61,3 +61,7 @@ at the end of this iteration, we would have also defined software requirements, 
 ## Retrospective
 
 ## Process, Methods & Tools
+* Visual Studio Code.
+* Firebase Database.
+* angular
+* bootstrap & Create new forum.
