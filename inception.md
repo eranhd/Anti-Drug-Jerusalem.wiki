@@ -47,7 +47,7 @@ Set up to work with gps and save points on the map so that they will be compress
 |2|Unknown development environment | Medium | high |Learning through classmates<br>through the practitioner<br>and through videos YouTube | Writing in a known environment or learning comprehensively before starting work in the environment |
 |3|Writing software for several platforms|high | high |Write code in web to fit any platform|Adjusting expectations to the final product that will work on the specific desired platform |
 |4|Customer will not be satisfied with the final result|medium| medium |We will initiate meetings at each stage<br> of the development process to<br> see whether the customer likes the<br> continued development|We will give a product that meets the customer requirements |
-|5|Lack of knowledge to work with GPS|high| medium |Using a practitioner and various online forums| |
+|5|Lack of knowledge to work with GPS|high| medium |Using a practitioner and various online forums|We will review the use of GPS in the broad sense and will check that we can indeed provide everything related to GPS part in the app |
 |6|Change in team members Because of disagreement|low| low |We will solve the problems<br>and discuss their resolution|  |            |7|Customer will change its requirements|low|low |We will discuss the resolution of the request<br> and apply it to the system| |           
 
 
