@@ -40,7 +40,8 @@ At this Iteration we would have a prototype software complete. The prototype sof
 * Adding Report
 * End Shift
 * Setting report
-* Total Estimation 1 week
+* Total Estimation 1 week.
+
 at the end of this iteration, we would have also defined software requirements, according client requests.
 
  # Iteration2:
