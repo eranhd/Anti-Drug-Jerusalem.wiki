@@ -33,21 +33,6 @@ The document include:
 
  link to [issues](https://github.com/eranhd/Anti-Drug-Jerusalem/issues) and [board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects)
 
-
-
- # Iteration2:
-At this iteration we will start to deal with the gps from entering points and saving data in the Base database.
-
- *When starting shift-recording point of starting shift.
- *Record a point that has an event.
- *Record a point where there is no event.
- *View all points on a map on the site.
- *View the information on the site according to points such as: Hot points cold points ...
- # Iteration3:
-
- # Iteration4:
-
-
 ## Documentation
  [User Manual](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/User-Manual)
  
