@@ -1,4 +1,4 @@
-## Development Manual
+# Development Manual
 
 ## Table of Contents
 
