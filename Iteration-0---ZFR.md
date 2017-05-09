@@ -1,7 +1,5 @@
 # Iteration 0 - Zero Feature Release
 
-[Prototype](https://antidrugsjerusalem.firebaseapp.com/)
-
 # Web App Screen
 The main idea in the PC Web application contains:
 1. Login
