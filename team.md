@@ -2,6 +2,13 @@ Welcome to the Anti-Drug-Jerusalem wiki!
 
 # Team Page
 
+## Table of Contents
+1. [Team members](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/team#team-members)
+2. [Group diversification](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/team#group-diversification)
+3. [client](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/team#client)
+4. [Team Value](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/team#team-value)
+5. [Team Communication](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/team#team-communication)
+
 ## Team members
 
 
@@ -19,7 +26,7 @@ with this differences we can build a diverse and uniqueness project with differe
 * Client: Jerusalem union against drugs and alcohol.
 * Type: Organization.
 
-### Team Value
+## Team Value
 
 In a special project we emphasize the team work.
 Supporting each other,
@@ -27,7 +34,7 @@ collaborations and sharing knowledge,
 We understand that each one of us has its strong points so we need to listen to each other,
 be tolerant and keep on open minded atmosphere and Behaving with integrity.
 
-### Team Communication
+## Team Communication
 We discuss our development on Weekly meetings, on the meetings we are setting goals, and working together on the same place. We have A whatsApp Group related to the project. In addition, We discuss development at our gitter channel. we use Git tools for communication and for version control.
 We discuss development at our <a href="https://gitter.im/Anti-Drug-Jerusalem/Lobby">Gitter chat</a> and our whatsapp group chat.
 
