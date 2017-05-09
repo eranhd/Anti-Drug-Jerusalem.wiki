@@ -6,7 +6,7 @@
 2. [Project lisence](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#project-lisence)
 3. [Labieres & Files](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#labieres--files)
 4. [Debug](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#debug)
-5. [New Version](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#new-version 
+5. [New Version](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#new-version)
 6. [Bug List](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#bug-list)
 
 
