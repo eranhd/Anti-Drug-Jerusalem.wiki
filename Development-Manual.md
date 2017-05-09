@@ -1,6 +1,6 @@
 ## Development Manual
 
-# Table of Contents
+## Table of Contents
 
 1. [How To Get The Code](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#how-to-get-the-code)
 2. [Project lisence](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#project-lisence)
