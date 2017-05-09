@@ -1,7 +1,14 @@
 # Iteration 0 - Zero Feature Release
 
 ## Table of Contents
-1.([Web App Screen](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#web-app-screen))
+1. [Web App Screen](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#web-app-screen)
+2. [App Screen](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#app-screen)
+3. [Iteration Goal](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#iteration-goal)
+4. [Task Management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#task-management)
+5. [Documentation](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#documentation)
+   * [Documentation Of Relavant Links](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#documentation-of-relevant-links)
+6. [Metting Summaries](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#meeting-summaies)
+7. [Process, Methods & Tolls](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#process,-methods-&-tolls)
 ***
 
 
