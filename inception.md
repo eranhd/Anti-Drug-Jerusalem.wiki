@@ -3,8 +3,8 @@
 ## Table of Contents
 1. [Process](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#process)
 2. [Initial feature list](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#initial-feature-list)
-   *[Website](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#website)
-   *[Application](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#application)
+   * [Website](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#website)
+   * [Application](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#application)
 3. [Initial Planningl](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#initial-planning)
 4. [Risk Management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#risk-management)
 5. [Tools](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#tools)
