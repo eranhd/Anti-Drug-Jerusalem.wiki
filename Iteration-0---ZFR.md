@@ -15,7 +15,7 @@
 
 
 
-# Web App Screen
+## Web App Screen
 The main idea in the PC Web application contains:
 1. Login
 2. Home Page
@@ -24,7 +24,7 @@ The main idea in the PC Web application contains:
 5. Maps
 6. Graphs
 
-# App Screen
+## App Screen
 The main idea in mobile application contains:
 1. Login
 2. Add Report
@@ -33,7 +33,7 @@ The main idea in mobile application contains:
 
 
 
-# Iteration Goal
+## Iteration Goal
 This ZFR document describes which missions we done already and which missions we to do in the future with the priority of each issue. It's help us to understand what is the bugs in our project,in which state we are and about what we need to focus on in order to be able finish our job.
 
 The document include:
@@ -43,13 +43,13 @@ The document include:
  * Preliminary documentation
  * Planning the first round using the Scram method
 
-# Task Management
+## Task Management
  * [Main Task Board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects/1)
 
  link to [issues](https://github.com/eranhd/Anti-Drug-Jerusalem/issues) and [board](https://github.com/eranhd/Anti-Drug-Jerusalem/projects)
 
-# Documentation
-##  Documentation of Relevant links
+## Documentation
+###  Documentation of Relevant links
 
  [Prototype](https://antidrugsjerusalem.firebaseapp.com/)
 
@@ -60,16 +60,17 @@ The document include:
  [SRS](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SRS)
 
  [SDS](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS)
-# Meeting Summaries
+
+## Meeting Summaries
 In this session we distribute roles of team members, and open a progress table to track project tasks.
 After consulting with our course instructor, it was decided to meet with the client in order to continue the work on the project.
 During our last meeting with the client, we showed our SRS document and system prototype based on the first meeting we had. We discussed the requirements and decided together to focus on the mobile application and also on the PC web application. We focus and manufacture the application by knowing the encounter with the client. Mobile applications for volunteer staff and volunteer team manager.
 
-# Process, Methods & Tools
+## Process, Methods & Tools
 * Visual Studio Code.
 * Firebase Database.
 * angular
 * bootstrap & Create new forum.
 
-# Next iteration 1 MVP
+## Next iteration 1 MVP
 [Iteration 1 MVP](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/iteration-1-MVP)
