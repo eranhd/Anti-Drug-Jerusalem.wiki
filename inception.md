@@ -1,5 +1,21 @@
 # Project Inception / Planning Page
 
+## Table of Contents
+1. [Process](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#process)
+2. [Initial feature list](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#initial-feature-list)
+  * [Website](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#website)
+  * [Application](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#application)
+3. [Initial Planningl](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#initial-planning)
+4. [Risk Management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#risk-management)
+5. [Tools](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#tools)
+6. [Deployment](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#deployment)
+7. [Version control](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#version-control)
+8. [Coding Convention](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#coding-convention)
+9. [Schedule](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#schedule)
+10.[Use Case](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#use-case)
+11.[Testing Strategy](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/inception#testing-strategy)
+***
+
 ## Process
 
 We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are hackers who don't need all of that :-)
@@ -9,13 +25,13 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
  The system will include a smartphone application and a site where all the information will be stored and presented in a 
  convenient way to the user.
 
-##### website:
+### website:
 1. Open a user by administrator / patroller / user privileges, etc.
 2. View information and statistics.
 3. The database will be stored in firebase and will be linked to the site.
 4. The site will include editing a shift report and an event report.
 
-##### application:
+### application:
 1. When the sightseeing begins, the user will have to fill out an initial report.
 2. View all points to visit during the sightseeing 
 3. Marking a point when there is youth activity
