@@ -1,5 +1,5 @@
 # SDS - Software Design Specification
-# Table of Contents
+## Table of Contents
 1. [Introduction Document Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#introduction-document-goals)
 2. [Main Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#main-goals)
 3. [Main Product Features & Capabilities](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#main-product-features--capabilities)
@@ -24,7 +24,7 @@ This document will describe in detail the software architecture and design of th
 6. Check the correctness of the structure
 
 
-### Main Product Features & Capabilities:
+## Main Product Features & Capabilities:
 | | Main Capability   | Capability Description | Risks Level  |
 |-|:------:|:-------------------:|----------:|
 |1|Register to the system|  Anti-Drug-Jerusalem members need to be able to register to the system and get their permissions| High |
@@ -51,13 +51,13 @@ This document will describe in detail the software architecture and design of th
 ![class diagram](http://i.imgur.com/pqeFUna.png)
 
 
-### Persistence
+## Persistence
 
 - Still the organization has not decided where to store database. Currently the application's data, the information about the activities, as well the system structure and objects - will be stored in a database placed at the organization’s server firebases.
 - When the device regains connection, the real-time Database synchronizes the local data changes with the remote updates.
 - Additional maintenance and management will be in the hands at Anti Drug & Alcohol Jerusalem.
 
-### Non-functional Requirements
+## Non-functional Requirements
 The design suggested in this document is related to the following non-functional requirements:
 - security - The system protects the details of patients in the organization by not being accessible to any user or available to the public, but only to the organization's managers who need this information.
 - maintainability - The customer is given the ability to change the product according to his requirements, meaning that the customer will be able to continue to repair and modify the finished application easily without us.
@@ -65,7 +65,7 @@ We provide this option because the application provides the customer with things
 - usability - The product will contribute to the efficiency of the organization's work: through a more convenient and accessible information gathering, access to the tour map in real time.
 When these are the main problems that are currently being created for the customer.
 
-### Initial Test Plan (optional)
+## Initial Test Plan (optional)
 
 In order to make sure that our program will create genuine reports and will show the correct and realistic statistics, there is a need in tests that will verify this issue.
 
