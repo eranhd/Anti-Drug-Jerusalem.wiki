@@ -1,4 +1,4 @@
-### How to use our app:
+## How to use our app:
 - The first page of the application will display a user connection screen which will direct the user to the next page in the application that will contain a menu according to his permissions.
 
 - The second page will contain a menu for user use when there will actually be at least two different options:
