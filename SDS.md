@@ -1,8 +1,8 @@
 # SDS - Software Design Specification
 # Table of Contents
-1. [Introduction Document Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#web-app-screen)
-2. [Main Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#app-screen)
-3. [Main Product Features & Capabilities](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#iteration-goal)
+1. [Introduction Document Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#introduction-document-goals)
+2. [Main Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#Main Goals)
+3. [Main Product Features & Capabilities](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#Main Product Features & Capabilities)
 4. [Related Documentation](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#task-management)
 5. [UML Modeling](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#documentation)
    * [Documentation Of Relavant Links](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#documentation-of-relevant-links)
