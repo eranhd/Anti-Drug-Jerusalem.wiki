@@ -1,6 +1,5 @@
-Welcome to the Anti-Drug-Jerusalem wiki!
+#Welcome to the Anti-Drug-Jerusalem wiki Team Page!
 
-# Team Page
 
 ## Table of Contents
 1. [Team members](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/team#team-members)
