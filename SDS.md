@@ -4,13 +4,12 @@
 2. [Main Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#main-goals)
 3. [Main Product Features & Capabilities](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#Main Product Features & Capabilities)
 4. [Related Documentation](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#task-management)
-5. [UML Modeling](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#documentation)
-   * [Documentation Of Relavant Links](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#documentation-of-relevant-links)
-6. [Deployment Diagrams](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#meeting-summaies)
-7. [Class Diagrams](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#process-methods--tools)
-8. [Persistence](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/iteration-1-MVP)
-9. [Non-functional Requirements]
-10. [Initial Test Plan (optional)]
+5. [UML Modeling](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#uml-modeling)
+   * [Deployment Diagrams](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#deployment-diagrams)
+   *  [Class Diagrams](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#class-diagrams)
+8. [Persistence](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#persistence)
+9. [Non-functional Requirements](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#non-functional-requirements)
+10. [Initial Test Plan (optional)](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#initial-test-plan-optional)
 
 ## Introduction Document Goals
 This document will describe in detail the software architecture and design of the project native application.The document we will describe the structure of the various classes.This document will provide several views of the system design to facilitate communication and understanding of the system. He intends to capture and pass on the significant architectural and design decisions made for this project
