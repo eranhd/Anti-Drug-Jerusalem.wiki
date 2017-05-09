@@ -1,4 +1,14 @@
-### Development Manual
+## Development Manual
+
+# Table of Contents
+
+1. [How To Get The Code](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#how-to-get-the-code)
+2. [Project lisence](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#project-lisence)
+3. [Labieres & Files](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#labieres--files)
+4. [Debug](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#debug)
+5. [New Version](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#new-version 
+6. [Bug List](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#bug-list)
+
 
 ## How To Get The Code
  The code will be on your github page. For an explanation please contact the project team.
