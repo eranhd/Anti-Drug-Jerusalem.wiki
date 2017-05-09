@@ -2,7 +2,7 @@
 # Table of Contents
 1. [Introduction Document Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#introduction-document-goals)
 2. [Main Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#main-goals)
-3. [Main Product Features & Capabilities](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#Main Product Features & Capabilities)
+3. [Main Product Features & Capabilities](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#main-product-features--capabilities)
 4. [Related Documentation](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR#task-management)
 5. [UML Modeling](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#uml-modeling)
    * [Deployment Diagrams](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/SDS#deployment-diagrams)
