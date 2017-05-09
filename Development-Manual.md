@@ -9,6 +9,7 @@
 ## Labieres & Files
 
 ## Debug
+For any problem and technical support you can contact us with the contact details at the following page:
 
 ## New Version
 
