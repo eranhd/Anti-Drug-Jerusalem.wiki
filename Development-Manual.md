@@ -10,6 +10,7 @@
 
 ## Debug
 For any problem and technical support you can contact us with the contact details at the following page:
+(https://github.com/eranhd/Anti-Drug-Jerusalem.wiki.git)
 
 ## New Version
 
