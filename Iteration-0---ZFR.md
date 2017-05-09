@@ -1,7 +1,7 @@
 # Iteration 0 - Zero Feature Release
 
 ## Table of Contents
-1.[[Web App Screen|Web App Screen]]
+1.[[Web App Screen|#Web App Screen]]
 ***
 
 
