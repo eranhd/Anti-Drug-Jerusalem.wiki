@@ -1,1 +1,0 @@
-[Iteration 0   ZRF](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-0---ZFR)
