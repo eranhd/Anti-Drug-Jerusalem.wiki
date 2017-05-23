@@ -1,5 +1,5 @@
 
-[https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/app-release.apk?raw=tru](Download)
+[https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/app-release.apk?raw=true](Download)
 
 ## link Mobile Appllication
 
