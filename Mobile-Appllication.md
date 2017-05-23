@@ -1,4 +1,5 @@
-[https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/app-release.apk?raw=true](Download)
+## Log in to the Hosting
+[Log in to the hosting](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/app-release.apk?raw=true)
 
 ## link Mobile Appllication
 
