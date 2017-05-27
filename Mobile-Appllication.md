@@ -43,10 +43,14 @@ Then a new page is opened that needs to register all the volunteers and then the
 This page arrives after each entry starting the tour. In the King of the Tour volunteers can add important points and report an event
 ****
 ![main screen after start shift](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%A2%D7%9E%D7%95%D7%93%20%D7%94%D7%91%D7%99%D7%AA.png?raw=true)
-
-***
+****
+This page arrives after each entry starting the tour. In the King of the Tour volunteers can add important points and report an event.
+If he chooses to add a dot come to this page.
+On this page he has two options to choose "cold spot" and "hot spot".
+****
 
 ![add spot](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%94%D7%95%D7%A1%D7%A4%D7%AA%20%D7%A0%D7%A7%D7%95%D7%93%D7%94.png?raw=true)
+*****
 
 ****
 ![important phone](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D%20%D7%97%D7%A9%D7%95%D7%91%D7%99%D7%9D.png?raw=true)
