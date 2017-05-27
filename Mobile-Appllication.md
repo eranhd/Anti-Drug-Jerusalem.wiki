@@ -12,8 +12,6 @@ The application was built in the form of Web application, so there is no need to
 
 [Login to Download Mobile Appllication](https://antidrugsjerusalem.firebaseapp.com/login)
 
-## Screen Shot
-
 ## Result screenn shot
 
 ### Main application for Internet access
