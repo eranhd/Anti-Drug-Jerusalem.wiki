@@ -25,6 +25,8 @@ Once logged in the user will switch to the second page. From this page the user 
 ****
 ![main screen](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%9E%D7%A1%D7%9A%20%D7%94%D7%91%D7%99%D7%AA%20%D7%9C%D7%A4%D7%A0%D7%99%20%D7%AA%D7%97%D7%99%D7%9C%D7%AA%20%D7%A1%D7%99%D7%95%D7%A8.png?raw=true)
 
+Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button.
+In case he chooses the "start the tour" he comes to this page. This page has the option to write the "staff number", "number of volunteers", "team leader"
 ****
 ![start shift empty](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%AA%D7%97%D7%99%D7%9C%D7%AA%20%D7%9E%D7%A9%D7%9E%D7%A8%D7%AA%20%D7%A8%D7%99%D7%A7.png?raw=true)
 
