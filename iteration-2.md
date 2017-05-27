@@ -15,10 +15,10 @@ include 3 section:
 2. last shift and report i think 20 last report is ol
 3. action patrols. 
 
-### last shift
+## last shift
 display as a list, when pressed some shift show popup that display all details of this shift
 
-### action patrol
+## action patrol
 when patrol start, appear in home page at action patrol section new row with the detail of new this patrol
 
 
