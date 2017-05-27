@@ -1,12 +1,17 @@
 
 [https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/app-release.apk?raw=true](Download)
-
+##About the App
+A mobile web application that helps you communicate with the organization manager / volunteer coordinator / volunteers in the field. The main purpose of the application is to provide information or track children. In the area where the children are located and how many children there are, and even if general massage is needed for all children. By volunteers in the field.
+##How to use?
+The application was built in the form of Web application, so there is no need to make special installations in order to use the product. The product is also suitable for use on the personal computer, tablets and smart cell phones.
 ## link Mobile Appllication
 
 [Login to Download Mobile Appllication](https://antidrugsjerusalem.firebaseapp.com/login)
 ## Screen Shot
 ### Result screenn shot
-
+Main application for Internet access
+Each user receives their password from the organization. The user name is his or her ID number.
+Fill in your username and password and click the Connect button
 ***
 ![login page](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%9E%D7%A1%D7%9A%20%D7%9B%D7%A0%D7%99%D7%A1%D7%94.png?raw=true)
 
