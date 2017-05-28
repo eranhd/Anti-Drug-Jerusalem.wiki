@@ -27,7 +27,7 @@ Fill in your username and password and click the Connect button
 Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button
 ****
 
-![main screen](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/S70528-10034932.jpg?raw=true)
+![main screen](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/S70528-10034932.png?raw=true)
 
 ****
 Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button.
