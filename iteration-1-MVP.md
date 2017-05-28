@@ -21,7 +21,7 @@ at the end of this iteration, we would have also defined software requirements, 
 Each user receives their password from the organization. The user name is his or her ID number.
 Fill in your username and password and click the Connect button
 ***
-![login page](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/S70528-10013046..png?raw=true)
+![login page](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/S70528-10013046.png?raw=true)
 ****
 
 Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button
