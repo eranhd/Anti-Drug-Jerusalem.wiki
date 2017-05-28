@@ -12,7 +12,7 @@ The application was built in the form of Web application, so there is no need to
 
 ## link to The website
 
-[Login to Mobile Appllication](https://antidrugsjerusalem.firebaseapp.com/login)
+[Login The website Mobile Appllication](https://antidrugsjerusalem.firebaseapp.com/login)
 
 ## Result screenn shot
 
