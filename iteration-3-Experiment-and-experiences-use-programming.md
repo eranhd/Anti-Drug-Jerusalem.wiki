@@ -38,12 +38,9 @@ Each team member has a task in this iteration, so that the tasks are properly di
 ## Retrospective
 
 ## Process, Methods & Tools
-## Iteration 4 - Testing & Login logic:
+##  Next Iteration 4 - Testing & Login logic Planning:
 
-US6-8: Web user authentication - Login logic.
+Web user authentication - Login logic.
 Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
-
-## Next Iter4: Testing & Login logic Planning
-
 In the next iteration, the following functionality will be finished
 
