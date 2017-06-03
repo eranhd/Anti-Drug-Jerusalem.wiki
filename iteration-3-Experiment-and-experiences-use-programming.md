@@ -45,7 +45,7 @@ Each team member has a task in this iteration, so that the tasks are properly di
 ## Process, Methods & Tools
 ##  Next Iteration 4 - Testing & Login logic Planning:
 
-Web user authentication - Login logic.
-Series of tests(in addition to the tests of every iteration) about the application, the server and the database.
-In the next iteration, the following functionality will be finished
+* For the next iteration,
+* We will do statistics on the information (reports) we received from the field.
+* We will do a series of tests (in addition to testing of each iteration) on the application, server and database.
 
