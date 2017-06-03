@@ -8,22 +8,11 @@ The project will be develop by few rounds. The ZFR (Zero Feature Release), the f
 
 ## Iteration 3 - Experiment and experiences use programming
 
-US1: Add experience - Send messages ability
-US2: Remove experience - Remove messages ability
-US3: Update experience - Update messages ability
-US4: Comment on experience - Comment on messages ability
-US5: Read experience - Read messages ability
-
-## Team Roles
-
-## Task Management
-## links to issues and boards
-
-## Total Estimation
-
-
-
-
+Add experience - Send messages ability
+Remove experience - Remove messages ability
+Update experience - Update messages ability
+Comment on experience - Comment on messages ability
+Read experience - Read messages ability
 
 
 ## Deployment
