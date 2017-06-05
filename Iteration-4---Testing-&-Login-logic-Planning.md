@@ -1,4 +1,6 @@
-##  Next Iteration 4 - Testing & Login logic Planning:
+# Iteration 4 - Testing & Login logic Planning:
+
+## Table of Contents
 
 ## Iteration Goals
 
