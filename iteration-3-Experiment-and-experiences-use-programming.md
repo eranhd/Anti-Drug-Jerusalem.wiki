@@ -43,9 +43,10 @@ Each team member has a task in this iteration, so that the tasks are properly di
 
 
 
-##  Next Iteration 4 - Testing & Login logic Planning:
+##  Next Iteration 4 -  Doing Statistics & Testing logic Planning:
 
 ### For the next iteration:
 * We will do statistics on the information (reports) we received from the field.
 * We will do a series of tests (in addition to testing of each iteration) on the application, server and database.
 
+[Go To The Iteration-4](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing)
