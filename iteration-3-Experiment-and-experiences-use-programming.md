@@ -24,12 +24,12 @@
 
 app
 
-Use the following details to connect and check our app:
+## Use the following details to connect and check our app:
 
 User-name: 
 Password:
  
-## Meeting Summaries
+
 
 ## last shift
 display as a list, when pressed some shift show popup that display all details of this shift
@@ -40,9 +40,9 @@ when patrol start, appear in home page at action patrol section new row with the
 
 ## Team Goal
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time 
-## Retrospective
 
-## Process, Methods & Tools
+
+
 ##  Next Iteration 4 - Testing & Login logic Planning:
 
 ### For the next iteration,
