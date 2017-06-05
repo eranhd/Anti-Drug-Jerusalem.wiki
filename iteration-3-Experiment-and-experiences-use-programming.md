@@ -26,8 +26,8 @@ app
 
 ## Use the following details to connect and check our app:
 
-User-name: 
-Password:
+* User-name: 
+* Password:
  
 
 
