@@ -1,4 +1,4 @@
-##  Next Iteration 4 - Testing & Login logic Planning:
+##  Next Iteration 4 - Do Statistics & Testing Login logic Planning:
 
 ## Iteration Goals
 
