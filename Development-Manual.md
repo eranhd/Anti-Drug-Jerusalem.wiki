@@ -31,3 +31,4 @@ For any issues and technical support, you can contact us with the contact inform
 ### To add
 - A tree, when you create a new user it's and child of the creator.
 - Maps from google maps, JS api (Angular2) with marks.
+- Create forms in the admin area.
