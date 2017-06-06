@@ -21,7 +21,7 @@ The application was built in the form of Web application, so there is no need to
 Each user receives their password from the organization. The user name is his or her ID number.
 Fill in your username and password and click the Connect button
 ***
-![login page](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%9E%D7%A1%D7%9A%20%D7%9B%D7%A0%D7%99%D7%A1%D7%94.png?raw=true)
+![login page](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Login%20Screen.jpg?raw=true | width=100)
 
 
 ![login page2](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Login%20Screen.jpg?raw=true | width=100)
