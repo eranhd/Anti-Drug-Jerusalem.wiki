@@ -33,3 +33,6 @@ For any issues and technical support, you can contact us with the contact inform
 - Maps from google maps, JS api (Angular2) with marks.
 - Create forms in the admin area.
 - Keep session going by using local storage
+
+### R&D
+- analyze map coordinated to determine the location
