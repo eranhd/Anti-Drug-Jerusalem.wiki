@@ -18,43 +18,71 @@ The application was built in the form of Web application, so there is no need to
 
 ### Main application for Internet access
 
+*****
+
 Each user receives their password from the organization. The user name is his or her ID number.
 Fill in your username and password and click the Connect button
 ***
-![login page](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/login_screen_200x356.jpg?raw=true)
+![login page](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Login%20Screen.png)
+
+
 ****
 
 Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button
 ****
-![main screen](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%9E%D7%A1%D7%9A%20%D7%94%D7%91%D7%99%D7%AA%20%D7%9C%D7%A4%D7%A0%D7%99%20%D7%AA%D7%97%D7%99%D7%9C%D7%AA%20%D7%A1%D7%99%D7%95%D7%A8.png?raw=true)
-****
+![main screen](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Screen%20before%20beginning%20tour.png)
 
-Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button.
-In case he chooses the "start the tour" he comes to this page. This page has the option to write the "staff number", "number of volunteers", "team leader"
-****
-![start shift empty](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%AA%D7%97%D7%99%D7%9C%D7%AA%20%D7%9E%D7%A9%D7%9E%D7%A8%D7%AA%20%D7%A8%D7%99%D7%A7.png?raw=true)
 
 ****
-Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button.
-In case he chooses the "start the tour" he comes to this page. This page has the option to write the "staff number", "number of volunteers", "team leader".
-Then a new page is opened that needs to register all the volunteers and then the tour is completed.
+
+
+* Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button.
+* In case he chooses the "start the tour" he comes to this page. This page has the option to write the "staff number", "number of volunteers", "team leader"
 ****
-![start shift](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%AA%D7%97%D7%99%D7%9C%D7%AA%20%D7%9E%D7%A9%D7%9E%D7%A8%D7%AA%20%D7%9E%D7%9C%D7%90.png?raw=true)
+![start shift empty](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Starts%20a%20full%20shift%20tour.png)
+
 
 ****
+
+* Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button.
+* In case he chooses the "start the tour" he comes to this page. This page has the option to write the "staff number", "number of volunteers", "team leader".
+* Then a new page is opened that needs to register all the volunteers and then the tour is completed.
+****
+![start shift](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Screen%20of%20a%20full%20list%20of%20staff.png)
+
+
+****
+
 This page arrives after each entry starting the tour. In the King of the Tour volunteers can add important points and report an event
 ****
-![main screen after start shift](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%A2%D7%9E%D7%95%D7%93%20%D7%94%D7%91%D7%99%D7%AA.png?raw=true)
+![main screen after start shift](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Screen%20of%20the%20beginning%20of%20the%20tour%20started.png)
+
+
 ****
+
 If he chose "Add a point", you'll come to this page.
 On this page it has two options to choose "cold spot" and "hot spot".
 ****
+![add spot](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Screen%20describing%20the%20points.png)
 
-![add spot](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%94%D7%95%D7%A1%D7%A4%D7%AA%20%D7%A0%D7%A7%D7%95%D7%93%D7%94.png?raw=true)
+********
+
+Screen to fill a change type report.
+****
+![](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Screen%20to%20fill%20a%20report%20in%20King%20Shift.png)
+
+*******
+
+screen that describes the status of the team.
+***
+![](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/screen%20that%20describes%20the%20status%20of%20the%20team.png)
+
+
 *****
+
 On this page you arrive at the end or during the tour. Volunteers can send reports as needed to organizations such as the police, Magen David Adom, the fire department, the district coordinator and the district director.
 ****
-![important phone](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%98%D7%9C%D7%A4%D7%95%D7%A0%D7%99%D7%9D%20%D7%97%D7%A9%D7%95%D7%91%D7%99%D7%9D.png?raw=true)
+![important phone](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Screen%20describing%20important%20phones.png)
 
 
 ****
