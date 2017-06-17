@@ -8,8 +8,9 @@
 4. [Debug](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#debug)
 5. [New Version](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#new-version)
 6. [Bug List](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#bug-list)
-7. [Subjects](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#subjects)
-8. [ R&D]
+7. [To add](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#to-add)
+   [Subjects](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#subjects)
+   [ R&D](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Development-Manual#rd)
 
 
 ## How To Get The Code
