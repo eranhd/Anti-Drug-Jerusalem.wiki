@@ -48,6 +48,9 @@ when patrol start, appear in home page at action patrol section new row with the
 ## Team Goal
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time 
 
+## Process, Methods & Tools
+
+We use what we have learned in the course: We use angular 2 as our develop environment: we work on a our personal computers and merge them with the code. We have learned how to connect the database and how to work with this new environment and language.
 
 
 ##  Next Iteration 4 -  Doing Statistics & Testing logic Planning:
