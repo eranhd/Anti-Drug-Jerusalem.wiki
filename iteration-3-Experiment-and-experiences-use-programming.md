@@ -26,7 +26,7 @@
 * Check the statistics calculations of the report through the Excel file creation
 * The managers / staff coordinator will be able to read and see the live broadcasts on the home site
 
-## Some Pictures of What did we implement
+## Some images on the application of a website
 ****
 
 ![](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/IMG-20170611-WA0020.jpg)
