@@ -39,7 +39,7 @@ Once logged in the user will switch to the second page. From this page the user 
 * Once logged in the user will switch to the second page. From this page the user can "start the tour", "add a point" or "report an event" by clicking the relevant button.
 * In case he chooses the "start the tour" he comes to this page. This page has the option to write the "staff number", "number of volunteers", "team leader"
 ****
-![start shift empty](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Starts%20a%20full%20shift%20tour.png)
+![start shift empty](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%9E%D7%AA%D7%97%D7%99%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9E%D7%A9%D7%9E%D7%A8%D7%AA%20%D7%9E%D7%9C%D7%90.png)
 
 
 ****
@@ -48,7 +48,7 @@ Once logged in the user will switch to the second page. From this page the user 
 * In case he chooses the "start the tour" he comes to this page. This page has the option to write the "staff number", "number of volunteers", "team leader".
 * Then a new page is opened that needs to register all the volunteers and then the tour is completed.
 ****
-![start shift](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Screen%20of%20a%20full%20list%20of%20staff.png)
+![start shift](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%9E%D7%A1%D7%9A%20%D7%A9%D7%9C%20%D7%A8%D7%A9%D7%99%D7%9E%D7%94%20%D7%9E%D7%9C%D7%90%20%D7%A9%D7%9C%20%D7%94%D7%A6%D7%95%D7%95%D7%AA.png)
 
 
 ****
@@ -63,7 +63,7 @@ This page arrives after each entry starting the tour. In the King of the Tour vo
 If he chose "Add a point", you'll come to this page.
 On this page it has two options to choose "cold spot" and "hot spot".
 ****
-![add spot](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Screen%20describing%20the%20points.png)
+![add spot](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%9E%D7%A1%D7%9A%20%D7%A9%D7%9E%D7%AA%D7%90%D7%A8%20%D7%90%D7%AA%20%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA.png)
 
 ********
 
