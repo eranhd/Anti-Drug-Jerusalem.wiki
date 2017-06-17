@@ -65,7 +65,7 @@ This page arrives after each entry starting the tour. In the King of the Tour vo
 If he chose "Add a point", you'll come to this page.
 On this page it has two options to choose "cold spot" and "hot spot".
 ****
-![add spot](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/Screen%20describing%20the%20points.png)
+![add spot](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/%D7%9E%D7%A1%D7%9A%20%D7%A9%D7%9E%D7%AA%D7%90%D7%A8%20%D7%90%D7%AA%20%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA.png)
 
 ********
 
