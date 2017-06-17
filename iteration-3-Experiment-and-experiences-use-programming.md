@@ -8,15 +8,24 @@
 4. Improve the CSS design for both an app and a website.
 5. Finish the latest calculations and build an automated system for calculating the statistics of the report through the Excel file you created according to
 
+### Design
+* To mold the home site.
+* Design the app.
+* Edit the navigation bar of the home page that each tab will display the same color on the map.
+* Improve the reports box to make statistics on it
 
+### Functionalty
 
+#### Functionality We will thoroughly test the application:
 
-## Iteration 3 - Experiment and experiences use programming
+* Delete / edit user
+* App distribution for user types.
+* Check database for exceptions when no db is loaded
+* Has checked that an app user will be able to send and add removed reports
+* Check the dual connection to the app server
+* Check the statistics calculations of the report through the Excel file creation
+* The managers / staff coordinator will be able to read and see the live broadcasts on the home site
 
-* Test an experiment on Add and Submit Field Report
-* Testing has attempted to remove reporting from the system
-* Check out update experience and space report
-* Note on the experiment - response to capability
 
 ## Deployment
 
