@@ -1,7 +1,7 @@
 ## Table of Contents
 1. [Iteration1](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/iteration-1-MVP#iteration1)
 2. [Team Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/iteration-1-MVP#team-goals)
-1. [Task Management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/iteration-1-MVP#task-management)
+3. [Task Management](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/iteration-1-MVP#task-management)
 
 ***
 ## Iteration1:
