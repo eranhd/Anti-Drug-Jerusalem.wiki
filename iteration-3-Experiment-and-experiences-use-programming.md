@@ -2,14 +2,12 @@
 
 ## Iteration Goals
 
-* Experience in the field does the installation of all functionality.
-* To connect and perform authentication with the DB before logon, so that each user will be able to successfully log on to the system, including create a user by functioanlity administrator.
+1. Experiment installing an app with a customer.
+2. To connect and perform authentication with DB before logging on, so that each user will be able to successfully log on to the system, including create a user by the administrator.
+3. Check the receipt of reports from volunteers in the field.
+4. Improve the CSS design for both an app and a website.
+5. Finish the latest calculations and build an automated system for calculating the statistics of the report through the Excel file you created according to
 
-*  To check out reports on the ground
-
-*  At this point, we'll review our current code and add corrections to it to implement the need for our client.
-
-*  At this point we would also merge all of our systems and add dynamics to it.
 
 
 
