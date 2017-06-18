@@ -29,23 +29,18 @@
 ## Some images on the application of a website
 ****
 
+This image represents the location of the points where we made reports. Each report is displayed on a map with a different color to differentiate.
+
 ![](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/IMG-20170611-WA0020.jpg)
 
 ****
+This image represents the date, start and end hours, team leader, number of people on the team, number of occurrences, and points where we made reports.
+In the end we base our data on those statistics.
 
 ![](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/IMG-20170611-WA0019.jpg)
 
 ****
 ## Deployment
-
-app
-
-### Use the following details to connect and check our app:
-
-* User-name: 
-* Password:
- 
-
 
 
 ## Team Goal
