@@ -40,8 +40,10 @@ In the end we base our data on those statistics.
 ![](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/IMG-20170611-WA0019.jpg)
 
 ****
-
-
+## Meeting Summary
+### Summary of the meeting with the client:
+In the last iteration we completed and completed all the tasks of the last iteration, we finished all the queries (from the last interaction) and improved the design of the program.
+However we need to meet with the client again to hear what their opinion.
 
 ## Team Goal
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time 
