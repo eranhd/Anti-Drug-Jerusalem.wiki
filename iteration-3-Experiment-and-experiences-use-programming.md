@@ -40,7 +40,7 @@ In the end we base our data on those statistics.
 ![](https://github.com/eranhd/Anti-Drug-Jerusalem/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9E%D7%A1%D7%9A/IMG-20170611-WA0019.jpg)
 
 ****
-## Deployment
+
 
 
 ## Team Goal
