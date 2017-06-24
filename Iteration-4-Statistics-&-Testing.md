@@ -16,7 +16,17 @@ Each team member has a task in this iteration, so that the tasks are properly di
 
 ## Reflecting on the project and the course
 
-The three main lessons we have learned:
+#### The three main lessons we have learned:
+
+* Schedule management - Throughout the project, we learned about the meaning and importance of managing time for maximum success. 
+
+* Learn how to interact with customers, how to focus on key requirements and explain customers about technology to non-technical people.
+
+
+* Teamwork- In this project we learned to work together as a team, how to divide the work between us. Since we work as a group, each of us updates the code using his own computer, and we had to learn to manage and prevent work-related problems.
+
+
+#### The things we have learned have helped us and we are properly managing our code in git.
 
 
 
