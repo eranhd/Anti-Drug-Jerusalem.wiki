@@ -9,6 +9,7 @@
 4. [Team Goal](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/iteration-3-Experiment-and-experiences-use-programming#team-goal)
 5. [Process, Methods & Tools](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/iteration-3-Experiment-and-experiences-use-programming#process-methods--tools)
 6. [Next Iteration 4 ](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/iteration-3-Experiment-and-experiences-use-programming#next-iteration-4----doing-statistics--testing-logic-planning)
+
 ## Iteration Goals
 
 1. Experiment installing an app with a customer.
@@ -65,7 +66,8 @@ We use what we have learned in the course: We use angular 2 as our develop envir
 ##  Next Iteration 4 -  Doing Statistics & Testing logic Planning:
 
 ### For the next iteration:
-* We will do statistics on the information (reports) we received from the field.
+
 * We will do a series of tests (in addition to testing of each iteration) on the application, server and database.
+* We will meet with our client to show them the final product and hear what they have to say about an experiment they have made.
 
 [Go To The Iteration-4](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing)
