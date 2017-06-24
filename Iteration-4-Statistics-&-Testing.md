@@ -8,6 +8,14 @@
 ## Team Goal
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time 
 
+## Update the product documentation
+
+## Discussion on the spirit / values of the staff
+
+## Discussion on the development process
+
+## Reflecting on the project and the course
+
 
 
 
