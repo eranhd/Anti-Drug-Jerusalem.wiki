@@ -6,19 +6,9 @@
 * We will do a series of tests (in addition to testing of each iteration) on the application, server and database.
 
 ## Team Goal
-Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time 
+Each team member has this Iteration task so that the tasks are distributed properly. Each of us can update the code and commit to it. This way of working makes it easier for us to track each other's work and helps us to finish the iteration in minimum time.
 
-## Meeting Summary & Feedback from client
 
-#### Summary of the meeting with the client:
-
-* We met with a member of the Jerusalem Anti-Drug and Alcohol Association. We showed them all the product work and reviewed the code with them.
-
-* so that the feature they could change things freely in their applications.
-
-* our client deeply impressed. He saw the effort we put to achive the most in such a little time and complimented us about our seriousness and the significant progress since our last session.
-
-* Basicly, the client felt massive satisfied from the product we have shown to him.
 
 ## Update the product documentation
 
@@ -47,6 +37,18 @@ Each team member has a task in this iteration, so that the tasks are properly di
 * Working with a project client: During the project we had to deal with the real customer requirements and do things as he wanted and see fit.
 
 * Project size: For the first time during our studies we had to deal with one large and complex project, so we need to learn and adjust the different way to work.
+
+## Meeting Summary & Feedback from client
+
+#### Summary of the meeting with the client:
+
+* We met with a member of the Jerusalem Anti-Drug and Alcohol Association. We showed them all the product work and reviewed the code with them.
+
+* so that the feature they could change things freely in their applications.
+
+* our client deeply impressed. He saw the effort we put to achive the most in such a little time and complimented us about our seriousness and the significant progress since our last session.
+
+* Basicly, the client felt massive satisfied from the product we have shown to him.
 
 
 
