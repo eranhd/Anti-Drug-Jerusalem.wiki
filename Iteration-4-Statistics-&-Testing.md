@@ -2,8 +2,8 @@
 
 ## Iteration Goals
 
-* We will do statistics on the information (reports) we received from the field.
 * We will do a series of tests (in addition to testing of each iteration) on the application, server and database.
+* Meet with our client to show them the final product.
 
 ## Team Goal
 Each team member has this Iteration task so that the tasks are distributed properly. Each of us can update the code and commit to it. This way of working makes it easier for us to track each other's work and helps us to finish the iteration in minimum time.
