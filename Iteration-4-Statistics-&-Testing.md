@@ -16,7 +16,7 @@ Each team member has a task in this iteration, so that the tasks are properly di
 
 ## Reflecting on the project and the course
 
-
+The three main lessons we have learned:
 
 
 
