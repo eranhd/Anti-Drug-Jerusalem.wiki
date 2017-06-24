@@ -8,7 +8,8 @@
 ## Team Goal
 Each team member has a task in this iteration, so that the tasks are properly distributed and we finish the iteration in the minimum time 
 
-## Meeting Summary
+## Meeting Summary & Feedback from client
+
 #### Summary of the meeting with the client:
 
 * We met with a member of the Jerusalem Anti-Drug and Alcohol Association. We showed them all the product work and reviewed the code with them.
