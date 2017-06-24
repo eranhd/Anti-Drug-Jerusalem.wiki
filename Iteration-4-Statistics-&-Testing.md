@@ -7,7 +7,7 @@
 4. [Discussion on the spirit / values of the staff](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#discussion-on-the-spirit--values-of-the-staff)
 5. [Discussion on the development process](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#discussion-on-the-development-process)
 6. [Reflecting on the project and the course ](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#reflecting-on-the-project-and-the-course)
-   * [ the-three-main-lessons-we-have-learned](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#the-three-main-lessons-we-have-learned)
+   * [ The three main lessons we have learned](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#the-three-main-lessons-we-have-learned)
    * [Challenges](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#challenges)
 7. [Meeting Summary Feedback From Client ](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#meeting-summary--feedback-from-clien)
 
