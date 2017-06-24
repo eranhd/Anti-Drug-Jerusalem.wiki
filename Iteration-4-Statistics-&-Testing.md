@@ -10,11 +10,27 @@ Each team member has this Iteration task so that the tasks are distributed prope
 
 
 
-## Update the product documentation
+## Documentation on the product
+
+* During the course we built an application and a website that provide this body with the ability to track the route during the tour, marking important points where there are various activities requiring response and the system of filling reports in the application in real time in the tour and at the end.
+
+* The site has different permissions for different users of the system, so the leaders of the association will be able to change and make any changes they want in the application easily.
 
 ## Discussion on the spirit / values of the staff
 
 ## Discussion on the development process
+
+* At first we met with the union, heard the problems they face today and gave an idea for solving the problem.
+
+* After that we started working on the app. We saw what we could and could not provide to the Association because of lack of time or ability during the course of studies.
+
+* We met again with the union and presented them with the product that we could provide and re-evaluate our expectations. We continued to be in constant contact with the union in miles and telephones during the entire project.
+
+
+* During the project, we dealt with a problem that the union contacted us but because of the size of the project and the short time there is a possibility for additional developments of the project in which the union is interested.
+
+    *  Taking a point that was "pinned" during a tour and giving a name to the point in real time and other information about it.
+    *  Providing a system that will consolidate all the statistics of all the tours and thus will receive the necessary information in a simpler and faster way to streamline the process.(Currently statistics are kept for each tour or event separately and the union must consolidate the results to continue working on the subject).
 
 ## Reflecting on the project and the course
 
