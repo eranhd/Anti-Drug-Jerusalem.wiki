@@ -3,6 +3,7 @@
 
 1. [Iteration Goals](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#iteration-goals)
 2. [Team Goal](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#team-goal)
+3. [After our meeting with the client](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-%26-Testing/_edit#after-our-meeting-with-the-client)
 3. [Documentation on the product](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#documentation-on-the-product)
 4. [Discussion on the spirit / values of the staff](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#discussion-on-the-spirit--values-of-the-staff)
 5. [Discussion on the development process](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#discussion-on-the-development-process)
@@ -19,7 +20,8 @@
 ## Team Goal
 Each team member has this Iteration task so that the tasks are distributed properly. Each of us can update the code and commit to it. This way of working makes it easier for us to track each other's work and helps us to finish the iteration in minimum time.
 
-
+## After our meeting with the client
+After our meeting with the client we were asked to add several functions. For a short time we finished the two new functions that the customer requested.
 
 ## Documentation on the product
 
