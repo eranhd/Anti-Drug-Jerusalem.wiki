@@ -11,6 +11,8 @@
    * [ The three main lessons we have learned](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#the-three-main-lessons-we-have-learned)
    * [Challenges](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#challenges)
 7. [Meeting Summary Feedback From Client ](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-&-Testing#meeting-summary--feedback-from-clien)
+    * [Summary of the meeting with the client](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-%26-Testing/_edit#summary-of-the-meeting-with-the-client)
+     * [The next step](https://github.com/eranhd/Anti-Drug-Jerusalem/wiki/Iteration-4-Statistics-%26-Testing/_edit#the-next-step)
 
 
 ## Iteration Goals
@@ -86,6 +88,11 @@ After our meeting with the client we were asked to add several functions. For a 
 * our client deeply impressed. He saw the effort we put to achive the most in such a little time and complimented us about our seriousness and the significant progress since our last session.
 
 * Basicly, the client felt massive satisfied from the product we have shown to him.
+
+#### the next step
+* Is the production of quality information from the content we collect and hope that one of the team will continue with the project for a final project and finish what we started ..
+
+* We hope that with the help of the system, the Jerusalem Association will be able to obtain a broader picture of what is actually happening within the neighborhoods and thus provide a better response to the youth and to the various tours
 
 
 
