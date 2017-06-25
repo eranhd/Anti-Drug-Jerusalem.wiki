@@ -41,6 +41,10 @@ After our meeting with the client we were asked to add several functions. For a 
 
 ## Discussion on the spirit / values of the staff
 
+* We worked with some new programming languages we had never learned in Angular 2.
+* New programming languages caused some difficulty, but we were able to overcome it with the help of the teaching staff.
+* During the work a company from the staff finished their tasks earlier than others, they helped other team members. This allows the spread of knowledge among all of us.
+
 ## Discussion on the development process
 
 * At first we met with the union, heard the problems they face today and gave an idea for solving the problem.
