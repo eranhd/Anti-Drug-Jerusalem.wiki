@@ -25,6 +25,14 @@ After our meeting with the client we were asked to add several functions. For a 
 
 ## Documentation on the product
 
+* The system was developed as a web system with a server side and a client in Angular 2. It relies on Google Maps services and firebase database.
+
+* The system was developed both as an application and as a website that serves as a database. The role of the application is to collect reports from the field that parent patrols fill, for each such report we collect more information such as team location, event time, etc.
+
+* On the site we present the information and give the coordinators the possibility to search reports according to certain criteria, see maps where happened every event and what happens in real-time real-life neighborhoods.
+
+* So they can get a broad picture of what is happening on their tours and maximize the effectiveness of the activity.
+
 * During the course we built an application and a website that provide this body with the ability to track the route during the tour, marking important points where there are various activities requiring response and the system of filling reports in the application in real time in the tour and at the end.
 
 * The site has different permissions for different users of the system, so the leaders of the association will be able to change and make any changes they want in the application easily.
